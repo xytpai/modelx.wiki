@@ -23,7 +23,7 @@ ${ROOT_DIR} 是高质量 LLM Pretrain 世界数据集。
 
 全部放到 ${ROOT_DIR}/wiki 下，然后一个文件差不多 200MB （多一点少一点都行）
 
-由于token消耗量可能比较大，简单任务转发到 private server api 抽。
+由于token消耗量可能比较大，简单任务转发到 private server api 抽。 (需要用当前agent工程的openai api类似方式)
 
 ```
 
