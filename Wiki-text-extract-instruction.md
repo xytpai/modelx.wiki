@@ -21,5 +21,7 @@ ${ROOT_DIR} 是高质量 LLM Pretrain 世界数据集。
 格式化文本请用markdown表示，图像以及垃圾信息删掉。
 怎么裁切你也得自己琢磨下，反正要高质量。
 
+由于token消耗量可能比较大，简单任务转发到 private server api 抽。
+
 ```
 
