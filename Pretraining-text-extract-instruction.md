@@ -67,6 +67,19 @@ ${ROOT_DIR} 是高质量 LLM Pretrain 世界数据集。
 python3 infer.py --model 2B --prompt "你好，请介绍一下自己。"
 你好！我是一个人工智能助手，可以帮助你回答问题、提供信息和建议，覆盖各种话题，包括科学、数学、文学、历史以及日常生活等等。请随时询问你想知道的内容！
 
+python3 infer.py --model 2B --prompt "1+2*(11+3)=?"
+The correct expression is 1+2*(11+3)=1+2*14=1+28=29.
+
+python3 infer.py --model 2B --prompt "Please solve the x: x^2+2 = 11"
+To solve the equation x^2 + 2 = 11, you just need to isolate x on one side of the equation. Here's the step-by-step process:
+
+1. Subtract 2 from both sides of the equation to get x^2 = 9.
+2. Divide both sides of the equation by the value of x^2, which is 9, to get x = sqrt(9).
+
+3. Calculate the square root of both sides of the equation to get x = 3 or -3. Since the square root of a negative number is not defined in real numbers, we only consider the positive root.
+
+Therefore, the solution to the equation x^2 + 2 = 11 is x = 3.
+
 python3 infer.py --model 2B --prompt "Write a fairly long story guided by the question of whether consciousness exists. Aim for about 400 words."
 
 The intangible essence of consciousness is beyond the reach of the physical, in the cognitive and psychological sciences at large. The Persona's mind, with its complex blend of thoughts, beliefs, emotions, and experiences, is not necessary to be considered the first person of a person until there is a chance that they can recognize the true one. While it is possible that consciousness can be found in some forms of the brain, it cannot be considered the "minuscule" or least accessible organ of the human mind. 
