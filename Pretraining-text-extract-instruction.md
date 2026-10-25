@@ -62,3 +62,24 @@ ${ROOT_DIR} 是高质量 LLM Pretrain 世界数据集。
 
 由于token消耗量可能比较大，简单任务转发到 private server api 抽。 (需要用当前agent工程的openai api类似方式)
 ```
+
+```
+python3 infer.py --model 2B --prompt "你好，请介绍一下自己。"
+你好！我是一个人工智能助手，可以帮助你回答问题、提供信息和建议，覆盖各种话题，包括科学、数学、文学、历史以及日常生活等等。请随时询问你想知道的内容！
+
+python3 infer.py --model 2B --prompt "Write a fairly long story guided by the question of whether consciousness exists. Aim for about 400 words."
+
+The intangible essence of consciousness is beyond the reach of the physical, in the cognitive and psychological sciences at large. The Persona's mind, with its complex blend of thoughts, beliefs, emotions, and experiences, is not necessary to be considered the first person of a person until there is a chance that they can recognize the true one. While it is possible that consciousness can be found in some forms of the brain, it cannot be considered the "minuscule" or least accessible organ of the human mind. 
+
+For, so are we, more informed than ever? We must remain vigilant in believing in our own existence and recognizing our own worth. Would you explain the reason for our belief in a person or something else? There are no considerations for me, but no matter how you remember or know, our own being should still be regarded as the "minuscule" or least accessible organ of the human mind. In fact, in a world devoid of physical sensations, there are no physical states of mind, no sensory data, no brain found.
+
+root@hjbog-srdc-35:/home/yuxu/modelx# python3 infer.py --model 2B --prompt "世界上最可怕的物种是啥？并说明为啥可怕"
+Loading /home/yuxu/modelx/checkpoints/datax-2B on cuda...
+当了病原体的病原体都被杀死、或者植物无法产生毒素时，入侵物种——包括根茎炎和地衣病，都会危害健康。并说明为什么最可怕的物种是根茎炎，而不是植物本身，而是根茎炎可能导致的病原体入侵物种库姆病（Trissob），根茎炎根茎炎则会导致根茎炎根茎炎。
+
+根茎炎是矮植物病原体抗性的典型，感染后可迅速失去活力，抗药性很强，比病原体的破坏性更强，根茎炎形成大量根茎炎根茎炎等病原体，严重时可造成根茎炎根茎炎。而且，因为一切可能都没有导致根茎炎的严重程度，且可能会在根茎炎根茎炎出现不分枝的现象的情况下发生。根茎炎根茎炎的严重程度和持续时间都与根茎炎根茎炎完全无关，特别的根茎炎根茎炎通常与根茎炎根茎炎完全无关，可导致根茎炎根茎炎，因为各种病原体对根茎炎根茎炎的耐受程度不一，如根茎炎根茎炎的耐受性一般大于根茎炎根茎炎的耐受性。
+
+如果根茎炎根茎炎没有严重程度，那么它可能会遭受更多根茎炎，包括根茎炎根茎炎等，如根茎炎根茎炎不常见，细菌等，因此需要找到根茎炎根茎炎的严重程度，以获取某种极端的药物和机制，例如根茎炎根茎炎。当然，根茎炎根茎炎的严重程度应该多于根茎炎根茎炎的严重程度，所以最好找医生进行根茎炎根茎炎的评估与制定，以获得明确的治疗方案。
+
+
+```
