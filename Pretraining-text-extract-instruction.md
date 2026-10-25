@@ -94,5 +94,7 @@ Loading /home/yuxu/modelx/checkpoints/datax-2B on cuda...
 
 如果根茎炎根茎炎没有严重程度，那么它可能会遭受更多根茎炎，包括根茎炎根茎炎等，如根茎炎根茎炎不常见，细菌等，因此需要找到根茎炎根茎炎的严重程度，以获取某种极端的药物和机制，例如根茎炎根茎炎。当然，根茎炎根茎炎的严重程度应该多于根茎炎根茎炎的严重程度，所以最好找医生进行根茎炎根茎炎的评估与制定，以获得明确的治疗方案。
 
-
+root@hjbog-srdc-35:/home/yuxu/modelx# python3 infer.py --model 2B --prompt "What is the most terrifying animal in the world? why? Tell me why?"
+Loading /home/yuxu/modelx/checkpoints/datax-2B on cuda...
+The most terrifying animal in the world is the pet marvels
 ```
